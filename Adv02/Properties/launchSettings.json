@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "Adv02": {
+      "commandName": "Project",
+      "nativeDebugging": false
+    }
+  }
+}
